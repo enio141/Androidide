@@ -1,0 +1,2 @@
+# Arquivos pesados de Androidide (ficam no Drive, nao no GitHub)
+# Remoto rclone: gdrive:Projetos/Androidide/arquivos-pesados
